@@ -296,5 +296,3 @@ else:
 To ignore a whole file, add `# xsoar-lint: skip-file`. The file must still be valid Python. If a file uses Python syntax that is newer than the Python version demisto-sdk runs on (and would otherwise fail with `E0001`), add `# xsoar-lint: skip-parse-file` on its own line. The file is then skipped before it is parsed, and the skip is logged.
 
 **Note**: The XSOAR linter can take both the error name and error code when using an inline comment disable message. Please note, that it is best to use the name which is most clear to understand.
-
-**Note**: Existing `# pylint: disable=...` comments for XSOAR linter messages are still respected, with minor differences in some uncommon cases. Use `# xsoar-lint:` in new code.
