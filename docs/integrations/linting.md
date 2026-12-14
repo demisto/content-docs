@@ -252,27 +252,47 @@ We run `bandit` with a confidence level of HIGH. In the rare case that it report
 
 ## XSOAR Linter
 
-This is a custom linter, based on pylint, whose main purpose is to catch errors regarding Cortex XSOAR code standards. The linter is activated using the pylint load plugins ability. We run this linter only with custom Cortex XSOAR error and warning messages (all other messages are disabled). On rare occasions, you may encounter a scenario in which you need to disable an error or warning message from being returned from by linter. To do this add an inline comment, as shown below, on the line you want to disable the error:
+This is a custom linter whose main purpose is to catch errors regarding Cortex XSOAR code standards. It is a standalone linter built on Python's `ast` module: it parses each file once and does not run or import the code. It reports only custom Cortex XSOAR error and warning messages. The rules that run depend on the support level of the pack (each level also runs the rules of the levels above it):
+
+| Support level | Rules |
+|---|---|
+| All (base, community, developer, preview) | `E9002` print, `E9003` sleep over 10 seconds, `E9004` exit, `E9005` quit, `E9006` CommonServerPython import that is not `*`, `E9007` `CommandResults(indicators=...)`, `E9010` yml command not implemented, `E9011` `test-module` not implemented, `E9012` `demisto.log`, `W9013` `http:` URL |
+| partner | `W9010` no try/except in `main`, `W9011` `return_error` used more than once, `W9012` no `return_error` in `main` |
+| certified partner | `E9001` `sys.exit` with an error code, `W9005` no `main`, `W9008` `demisto.results`, `W9009` `return_outputs`, `W9016` `demisto.params()` outside `main`, `W9017` `demisto.args()` outside `main` |
+| xsoar | `W9014` argument without a type annotation, `W9018` `main` does not raise `NotImplementedError`, `W9019` direct access to the args/params dict |
+
+Errors (`E`) fail the run, warnings (`W`) are only reported. A file that cannot be parsed is reported as `E0001`.
+
+On rare occasions, you may encounter a scenario in which you need to disable an error or warning message from being returned by the linter. To do this add an inline comment, as shown below, on the line you want to disable the error:
 
 ```
-# pylint: disable=<error-name>
+# xsoar-lint: disable=<error-name>
 ```
 
 For example:
 
 ```python
-print('Success!') # pylint: disable=print-exists
+print('Success!')  # xsoar-lint: disable=print-exists
 ```
 
-It is also possible to `disable` and then `enable` a block of code. The following example is taken from CommonServerPython.py:
+An inline comment at the end of a line that opens a block (for example `def`) applies to the whole block. To disable a message only on the next line, use `disable-next`:
 
 ```python
-# pylint: disable=sys-exit-exists
+# xsoar-lint: disable-next=print-exists
+print('Success!')
+```
+
+It is also possible to `disable` and then `enable` a block of code. A `disable` comment on its own line applies until the matching `enable` comment or the end of the block it is in:
+
+```python
+# xsoar-lint: disable=sys-exit-exists
 if IS_PY3:
     pass
 else:
     sys.exit(1)
-# pylint: enable=sys-exit-exists
+# xsoar-lint: enable=sys-exit-exists
 ```
 
-**Note**: Pylint can take both the error name and error code when using an inline comment disable message. Please note, that it is best to use the name which is most clear to understand.
+To ignore a whole file, add `# xsoar-lint: skip-file`. The file must still be valid Python. If a file uses Python syntax that is newer than the Python version demisto-sdk runs on (and would otherwise fail with `E0001`), add `# xsoar-lint: skip-parse-file` on its own line. The file is then skipped before it is parsed, and the skip is logged.
+
+**Note**: The XSOAR linter can take both the error name and error code when using an inline comment disable message. Please note, that it is best to use the name which is most clear to understand.
