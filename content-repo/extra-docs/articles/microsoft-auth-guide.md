@@ -7,22 +7,11 @@ This document includes the following sections to help you understand, set up, an
 
 - [Cortex XSOAR Application](#cortex-xsoar-application)
 - [Self Deployed Application](#self-deployed-application)
-      - [Permission Types and Flows](#permission-types-and-flows)
-    - [Using National Cloud](#using-national-cloud)
+- [Using National Cloud](#using-national-cloud)
 - [Authentication Flows](#authentication-flows)
-  - [Client Credentials Flow](#client-credentials-flow)
-    - [Certificate Thumbprint and Private Key](#certificate-thumbprint-and-private-key)
-  - [Authorization Code flow](#authorization-code-flow)
-    - [Example: configuring the Microsoft Graph User integration using a self-deployed and authorization code flow](#example-configuring-the-microsoft-graph-user-integration-using-a-self-deployed-and-authorization-code-flow)
-  - [Device Code Flow](#device-code-flow)
 - [Azure Managed Identities Authentication](#azure-managed-identities-authentication)
-    - [Applicable only when the integration runs on an Azure VM](#applicable-only-when-the-integration-runs-on-an-azure-vm)
-- [Revoke Consent](#revoke-consent)
 - [How to find Azure Integrations Parameters](#how-to-find-azure-integrations-parameters)
-- [Supported Authentication Flows for Microsoft integrations](#supported-authentication-flows-for-microsoft-integrations)
 - [Troubleshooting](#troubleshooting)
-      - [Reset authentication](#reset-authentication)
-      - [Authorization Code flow Troubleshooting](#authorization-code-flow-troubleshooting)
 
 Microsoft integrations (Graph and Azure) in Cortex XSOAR/XSIAM use Azure Active Directory (Azure AD) applications to securely authenticate with Microsoft APIs. These applications act as the bridge between XSOAR/XSIAM and Microsoft services, defining which API requests can be performed and what level of access is granted. The permissions and roles configured in the Azure application determine what data and actions the integration is authorized to access within your tenant.
 
