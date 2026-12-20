@@ -7,11 +7,22 @@ This document includes the following sections to help you understand, set up, an
 
 - [Cortex XSOAR Application](#cortex-xsoar-application)
 - [Self Deployed Application](#self-deployed-application)
-- [Using National Cloud](#using-national-cloud)
+      - [Permission Types and Flows](#permission-types-and-flows)
+    - [Using National Cloud](#using-national-cloud)
 - [Authentication Flows](#authentication-flows)
+  - [Client Credentials Flow](#client-credentials-flow)
+    - [Certificate Thumbprint and Private Key](#certificate-thumbprint-and-private-key)
+  - [Authorization Code flow](#authorization-code-flow)
+    - [Example: configuring the Microsoft Graph User integration using a self-deployed and authorization code flow](#example-configuring-the-microsoft-graph-user-integration-using-a-self-deployed-and-authorization-code-flow)
+  - [Device Code Flow](#device-code-flow)
 - [Azure Managed Identities Authentication](#azure-managed-identities-authentication)
+    - [Applicable only when the integration runs on an Azure VM](#applicable-only-when-the-integration-runs-on-an-azure-vm)
+- [Revoke Consent](#revoke-consent)
 - [How to find Azure Integrations Parameters](#how-to-find-azure-integrations-parameters)
+- [Supported Authentication Flows for Microsoft integrations](#supported-authentication-flows-for-microsoft-integrations)
 - [Troubleshooting](#troubleshooting)
+      - [Reset authentication](#reset-authentication)
+      - [Authorization Code flow Troubleshooting](#authorization-code-flow-troubleshooting)
 
 Microsoft integrations (Graph and Azure) in Cortex XSOAR/XSIAM use Azure Active Directory (Azure AD) applications to securely authenticate with Microsoft APIs. These applications act as the bridge between XSOAR/XSIAM and Microsoft services, defining which API requests can be performed and what level of access is granted. The permissions and roles configured in the Azure application determine what data and actions the integration is authorized to access within your tenant.
 
@@ -55,7 +66,7 @@ The application must have the required permissions and roles for the relevant AP
 The authentication flow you choose depends on the integration’s purpose and the target it acts on:
 
 - **Client Credentials Flow:** Used on behalf of the application. The integration authenticates as the application itself, not a user, allowing it to perform API requests at the tenant or organization level.
-- **Authoriztion Code Flow:** Used on behalf of a signed-in user through an interactive login.
+- **Authorization Code Flow:** Used on behalf of a signed-in user through an interactive login.
 This flow grants access based on the user’s permissions and is ideal for integrations that require user consent or need to act under a specific user’s identity.
 - **Device Code Flow:** When configured using this flow, the integration operates under the user’s context, similar to the authorization code flow, but it is designed for devices or environments where a browser-based login is not available.
 
