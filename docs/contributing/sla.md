@@ -20,7 +20,7 @@ Once your PR is open, the XSOAR content team commits to the following:
    
    2. If you are asked to make changes, you need to make those changes, and add a corresponding message in the pull request. Your reviewer will respond within **3 business days**. **Note:** You might have a few rounds of fixes. These commitments are the same for each round.
    
-   3. Your reviewer will be available for any questions during the review process - you can contact them on the PR itself or on slack ([DFIR Slack Community](https://start.paloaltonetworks.com/join-our-slack-community)).
+   3. Your reviewer will be available for any questions during the review process - you can contact them on the PR itself or through our [Contribution Contact Form](https://forms.gle/yheMPCeTXZu8429A9).
    
    4. Once your PR is approved and merged by your reviewer, an **internal PR** including your changes will be opened within an **hour**.
     The internal PR allows us to run our internal validity and security checks on your final code. The internal PR will be merged within **3 business days**.

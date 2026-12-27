@@ -199,11 +199,8 @@ function Home() {
               Are you a Cortex XSOAR Customer, Developer or Partner?
               <Link to="/docs/welcome"> Get Started Now!</Link>
               <br />
-              Join <b>#demisto-developers</b> on our{" "}
-              <a href="https://start.paloaltonetworks.com/join-our-slack-community">
-                Slack community
-              </a>{" "}
-              today.
+              Questions about your contribution?{" "}
+              <a href="https://forms.gle/yheMPCeTXZu8429A9">Contact us</a>.
             </div>
           </div>
         </section>
