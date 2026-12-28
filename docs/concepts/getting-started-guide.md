@@ -6,7 +6,7 @@ title: Getting Started Guide
 This guide will provide you with some pointers to jumpstart your development journey.  
 After reading it, you’ll have a starting point for creating new content for the Cortex XSOAR platform.  
 
-If you have any questions or need support, feel free to reach out to us on the `#demisto-developers` channel on our [Slack DFIR Community](https://start.paloaltonetworks.com/join-our-slack-community).  
+If you have any questions or need support, feel free to reach out to us through our [Contribution Contact Form](https://forms.gle/yheMPCeTXZu8429A9).  
 
 If you're a Technology Partner (or interested in becoming one), you can contact us via the [Cortex XSOAR Alliance Email](mailto:soar.alliances@paloaltonetworks.com).
  
@@ -17,13 +17,12 @@ Because of that, we recommend following these steps, and reading the aforementio
 2. Read the [FAQ](../concepts/faq).
 3. Register to the [Learning Center](http://education.paloaltonetworks.com/learningcenter), and go through the [Product Training section of "Become an XSOAR Partner"](../partners/become-a-tech-partner#3-take-required-training).
 4. For Cortex XSOAR server (non-content) documentation, refer to the [Cortex XSOAR Product Documentation Page](https://docs.paloaltonetworks.com/cortex/cortex-xsoar.html).
-5. Join the [Palo Alto Networks DFIR Slack community](https://start.paloaltonetworks.com/join-our-slack-community), and join the *#demisto-developers* channel.
-6. If you consider publishing your content to [Cortex XSOAR Marketplace](https://cortex.marketplace.pan.dev/marketplace), read the [contribution article](../contributing/contributing) for additional info.
-7. Obtain and install a copy of Cortex XSOAR.  
+5. If you consider publishing your content to [Cortex XSOAR Marketplace](https://cortex.marketplace.pan.dev/marketplace), read the [contribution article](../contributing/contributing) for additional info.
+6. Obtain and install a copy of Cortex XSOAR.  
     
     Installation instructions are available [here](https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/6.13/Cortex-XSOAR-Installation-Guide/Overview).
-8. If you are integrating with an external API, make sure you have API or SDK access to the product or solution you want to integrate with for testing purposes.
-9. Sign up to the [Developer Newsletter](https://start.paloaltonetworks.com/cortex-xsoar-developer-newsletter.html) to receive technical updates on developing and contributing.
+7. If you are integrating with an external API, make sure you have API or SDK access to the product or solution you want to integrate with for testing purposes.
+8. Sign up to the [Developer Newsletter](https://start.paloaltonetworks.com/cortex-xsoar-developer-newsletter.html) to receive technical updates on developing and contributing.
 
 ### Technology Partners
 To become a Technology Partner, read the "[Become a Technology Partner](../partners/become-a-tech-partner)" article, and contact our Cortex XSOAR Alliances Team ([soar.alliances@paloaltonetworks.com](mailto:soar.alliances@paloaltonetworks.com)) to make sure your use cases have been validated.

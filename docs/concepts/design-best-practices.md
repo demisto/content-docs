@@ -8,7 +8,7 @@ Remember, it's important to keep it simple - each command/API call at its time.
 
 Follow the [Contribution Design](../tutorials/tut-design) tutorial for more details.
 
-If you have any doubts or questions, please reach out to us over [Slack](https://dfircommunity.slack.com).
+If you have any doubts or questions, please reach out to us through our [Contribution Contact Form](https://forms.gle/yheMPCeTXZu8429A9).
 
 **Design Best Practices:**
 

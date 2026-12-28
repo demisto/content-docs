@@ -10,7 +10,7 @@ Content can be Cortex XSOAR, partner, or community supported.
 
 All content is open source, and is hosted on the [Cortex XSOAR Content GitHub Repository](https://github.com/demisto/content), licensed under the [MIT license](https://github.com/demisto/content/blob/master/LICENSE).  
 
-**If you have any questions or need support, reach out to us on the `#demisto-developers` channel on our [Slack DFIR Community](https://start.paloaltonetworks.com/join-our-slack-community).**  
+**If you have any questions or need support, reach out to us through our [Contribution Contact Form](https://forms.gle/yheMPCeTXZu8429A9).**  
 :::note
 This article is only for content contributions.
 For documentation contributions, refer to [Documentation Contributions](docs-contrib).  
@@ -83,7 +83,7 @@ The *Pull Request Process* section is not relevant for contributions that were c
 :::
 
 ## Guidelines
-Carefully review the following guidelines, as they will greatly enhance the likelihood of a swift, streamlined, and efficient review process for all parties involved. If you have any questions or require clarification, feel free to contact us through the Slack platform using the #demisto-developers channel.
+Carefully review the following guidelines, as they will greatly enhance the likelihood of a swift, streamlined, and efficient review process for all parties involved. If you have any questions or require clarification, feel free to contact us through our [Contribution Contact Form](https://forms.gle/yheMPCeTXZu8429A9).
 
 1. Begin by designing your contribution. We recommend to follow the [design guidelines](../concepts/design) to identify what you want to build and make sure it is aligned with our best practices. Also check out the [design tutorial](../tutorials/tut-design).
 2. Make sure you have all the [contributing requirements](../contributing/contrib-requirements) satisfied.

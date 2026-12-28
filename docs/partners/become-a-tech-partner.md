@@ -79,7 +79,7 @@ We'll ask you to complete the document and submit back to us for review prior to
 
 ## 5. Build the Integration
 
-Once the use cases document is approved, we will provide you with the Cortex XSOAR licenses. We encourage you to identify the technical team and provide us their contacts so we can create accounts and invite them to our Slack workspace. 
+Once the use cases document is approved, we will provide you with the Cortex XSOAR licenses. We encourage you to identify the technical team and provide us their contacts so we can create accounts for them. 
 
 We will also provide you a **Partner ID** that you will use during the GitHub submission process once the integration is complete.
 
@@ -87,11 +87,11 @@ We recommend your technical team review the docs on this site, and the following
 - Our [GitHub Content repository](https://github.com/demisto/content)
 - Cortex XSOAR [Documentation](https://docs.paloaltonetworks.com/cortex/cortex-xsoar.html)
 - Cortex XSOAR [Installation Guide](https://docs.paloaltonetworks.com/cortex/cortex-xsoar/6-0/cortex-xsoar-admin/installation.html)
-- Our [Slack channel](https://start.paloaltonetworks.com/join-our-slack-community) #demisto-developers
+- Our [Contribution Contact Form](https://forms.gle/yheMPCeTXZu8429A9)
 - Cortex XSOAR [Concepts, and Terminology](https://docs.paloaltonetworks.com/cortex/cortex-xsoar/6-0/cortex-xsoar-admin/cortex-xsoar-overview/cortex-xsoar-concepts)
 - Cortex XSOAR [integration video tutorial](https://youtu.be/bDntS6biazI)
 
-Please reach out on Slack if you need any technical assistance or guidance. Follow the [Getting Started Guide](../concepts/getting-started-guide) to understand all the requirements and components.
+Please reach out to us through the contact form if you need any technical assistance or guidance. Follow the [Getting Started Guide](../concepts/getting-started-guide) to understand all the requirements and components.
 
 At a minimum, an integration consists in:
 - The Python code that connects to your product(s)

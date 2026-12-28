@@ -5,7 +5,7 @@ title: Pull Request Conventions
 
 If you open a GitHub Pull Request (PR) against the Cortex XSOAR [repository](https://github.com/demisto/content), a reviewer from the Content Team will be assigned and will accompany you in the process of getting your contribution released.
 
-We receive lots of contributions and, while our reviewers always stay on top of all the requests, we recommend you to check the PR updates often and, if you think the process is stalled, feel free to "ping" the assigned reviewer by adding a new comment to the PR with a [mention](https://github.blog/2011-03-23-mention-somebody-they-re-notified/) or reach out in the **#demisto-developers** channel on our [Slack Community](https://dfircommunity.slack.com).
+We receive lots of contributions and, while our reviewers always stay on top of all the requests, we recommend you to check the PR updates often and, if you think the process is stalled, feel free to "ping" the assigned reviewer by adding a new comment to the PR with a [mention](https://github.blog/2011-03-23-mention-somebody-they-re-notified/) or reach out to us through our [Contribution Contact Form](https://forms.gle/yheMPCeTXZu8429A9).
 
 We value your contributions and want to make sure that your experience is smooth and easy and to reduce the amount of time and effort required to the minimum: in order to achieve it, we kindly ask for your support in following a few guidelines that will help us.
 
@@ -17,7 +17,7 @@ Please use the following guidelines when working on the changes requested by our
 
 - Use clear and brief messages for your commits ([this article](https://chris.beams.io/posts/git-commit/) has good examples).
 
-- Do **NOT** use force pushes (i.e. `git push --force`): if you end up in a situation where you need to force push, it's probably better to reach to us and ask (in the PR itself or via [Slack](https://dfircommunity.slack.com)).
+- Do **NOT** use force pushes (i.e. `git push --force`): if you end up in a situation where you need to force push, it's probably better to reach to us and ask (in the PR itself or through our [Contribution Contact Form](https://forms.gle/yheMPCeTXZu8429A9)).
 
 - During the process our reviewers might ask for several changes. Please work through the entire list and commit all the changes.
 
@@ -82,4 +82,4 @@ Browse to the failed CircleCI section and try to find the error message (usually
 
 ![CircleCI Error](/doc_imgs/contributing/circleci_error.png)
 
-If the error is unclear or you are in doubt, add a comment to the PR to ask the reviewer or post a question in the **#demisto-developers** channel on [Slack](https://dfircommunity.slack.com).
+If the error is unclear or you are in doubt, add a comment to the PR to ask the reviewer or use our [Contribution Contact Form](https://forms.gle/yheMPCeTXZu8429A9).
